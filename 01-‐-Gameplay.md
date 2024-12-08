@@ -4,6 +4,9 @@
 
 In **Untitled forest game** players will gather, grow, and greet various new life in their forest in the sky.
 
+![Humble Beginnings](./images/SkyForest.png)
+
+
 ## Foraging
 **Foraging** is a core gameplay mechanic that allows you to gather resources like plants, fungi, and other natural items essential for your survival and forest growth.
 
