@@ -4,7 +4,7 @@
 
 In **Untitled forest game** players will gather, grow, and greet various new life in their forest in the sky.
 
-![Your Pie in the Sky](images/SkyForest.png)
+![Your Pie in the Sky](./images/SkyForest.png)
 
 
 ## Foraging
