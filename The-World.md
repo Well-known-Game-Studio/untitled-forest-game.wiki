@@ -1,4 +1,4 @@
-# World Setting
+# Setting
 
 The world of **Untitled Forest Game** is 
 
