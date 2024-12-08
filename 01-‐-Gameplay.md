@@ -4,8 +4,8 @@
 
 In **Untitled forest game** players will gather, grow, and greet various new life in their forest in the sky.
 
-![Your Pie in the Sky](https://github.com/Well-known-Game-Studio/untitled-forest-game/tree/main/images/SkyForest.png)
-
+![Your Pie in the Sky](
+https://github.com/Well-known-Game-Studio/untitled-forest-game/blob/94aa1e5b9932dc4eff8cfe59197a3807866e6b11/images/SkyForest.png)
 
 ## Foraging
 **Foraging** is a core gameplay mechanic that allows you to gather resources like plants, fungi, and other natural items essential for your survival and forest growth.
