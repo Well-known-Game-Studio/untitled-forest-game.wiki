@@ -20,5 +20,5 @@ Your journey will involve managing a dynamic ecosystem, shaping the environment 
 ### Uncover the Mystery
 **Uncover how the world ended up in its desolate state**. Explore the secrets of the land as you reclaim it, discovering the story behind its abandoned past.
 
-## Getting Started
+## Release
 - **Platform**: Available on Windows.
