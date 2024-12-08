@@ -1,6 +1,6 @@
 # Gameplay
 
-In **Untitled Forest Game**, you will experience various aspects of gameplay that allow you to build, explore, and manage your evolving forest ecosystem.
+**Expand your land. Make a new home.** In **Untitled forest game** players will gather, grow, and greet various new life in their forest in the sky.
 
 ## Foraging
 **Foraging** is a core gameplay mechanic that allows you to gather resources like plants, fungi, and other natural items essential for your survival and forest growth.
@@ -8,7 +8,7 @@ In **Untitled Forest Game**, you will experience various aspects of gameplay tha
 *Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed luctus erat ut risus gravida, sed tristique ipsum tincidunt. Curabitur ullamcorper justo ut urna iaculis fermentum.*
 
 ## Platforming
-**Platforming** involves navigating across the forest by jumping, climbing, and avoiding obstacles. You'll need to adapt to the ever-changing terrain as you explore.
+**Platforming** involves navigating across the forest by jumping, climbing, swimming, and flying to reach other areas of your biome. You'll need to adapt to the ever-changing terrain as you explore if you want to make the best home for your new friends.
 
 *Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc condimentum augue libero, sit amet scelerisque sapien interdum eget. Nulla facilisi.*
 
