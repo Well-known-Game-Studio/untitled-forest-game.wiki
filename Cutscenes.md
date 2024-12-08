@@ -14,8 +14,8 @@ This page contains a list of cutscenes for **Untitled Forest Game** along with l
 To add more cutscenes, copy and paste the following template:
 
 ## Cutscene [#]: [Cutscene Title Here]
-- **Script**: Brief description of what happens in this cutscene.
-- **Storyboard**: [Link to Google Doc](https://docs.google.com/document/d/your-document-id)
-- **Google Sheet**: [Link to Google Sheet](https://docs.google.com/spreadsheets/d/your-spreadsheet-id)
+- **Description**: Brief description of what happens in this cutscene.
+- **Script**: [Link to Google Doc](https://docs.google.com/document/d/your-document-id)
+- **Storyboard**: [Link to Google Sheet](https://docs.google.com/spreadsheets/d/your-spreadsheet-id)
 
 *Feel free to expand this list as more cutscenes are added to the game.*
