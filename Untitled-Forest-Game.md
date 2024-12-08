@@ -1,4 +1,4 @@
-# Foreward
+# Forward
 
 Welcome to **Untitled Forest Game**, a unique blend of city-building and farming simulation, where you play as a tiny moss and grow a thriving forest ecology to reclaim barren lands. This is a game where you’ll manage a dynamic ecosystem, interact with adorable forest creatures, and take on different forms based on nature to solve puzzles and complete tasks. Every decision you make has an impact on the world, from growing tiny mushrooms to uprooting massive trees to make space for new life.
 
