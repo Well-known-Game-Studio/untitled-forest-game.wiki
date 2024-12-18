@@ -5,15 +5,16 @@ This page serves as a collection of ideas and references for **Untitled Forest G
 ## Game References
 Here are some games that may serve as inspiration or reference for elements of **Untitled Forest Game**.
 
-- **Game 1**: Description of how this game inspired certain aspects of the game.
-- **Game 2**: Brief note on what elements are being borrowed or inspired by this game.
+- **Final Fantasy Tactics Advance**: [FFTA Wiki Entry](https://en.wikipedia.org/wiki/Final_Fantasy_Tactics_Advance)
+Gorgeous isometric environment, fanciful but kind-of grounded creatures and characters.
+
+- **Core Keeper**: [Steam Link](https://store.steampowered.com/app/1621690/Core_Keeper/?l=english)
+Great use of lighting in a 2d environment. Very cool indoors and cave networks. Building and inventory systems as well as combat is snappy and feels quite nice.
 
 ## Art Ideas
 This section contains art concepts, visual inspiration, and ideas for the aesthetic direction of the game.
 
 - **Hilda**: [IMDB](https://www.imdb.com/title/tt6385540/)
-- **Final Fantasy Tactics Advance**: [FFTA Wiki Entry](https://en.wikipedia.org/wiki/Final_Fantasy_Tactics_Advance)
-- **Core Keeper**: [Steam Link](https://store.steampowered.com/app/1621690/Core_Keeper/?l=english)
 
 ## Game Mechanics Ideas
 Here are some ideas for game mechanics that might be explored or implemented in **Untitled Forest Game**.
