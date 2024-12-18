@@ -9,8 +9,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur ac nisi aucto
 ## Key Mechanics
 
 ### Foraging
-[![Foraging Flowchart Image](
-https://github.com/Well-known-Game-Studio/untitled-forest-game/blob/94aa1e5b9932dc4eff8cfe59197a3807866e6b11/images/forage-flowchart.png)](https://miro.com/app/board/uXjVL1zyLgs=/)  
+[![Foraging Flowchart](https://miro.com/app/board/uXjVL1zyLgs=/)  
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque et bibendum erat, in dictum orci. Morbi vel ante ut orci condimentum viverra vel et est.
 
 ## Clearing the Tutorial
