@@ -9,7 +9,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur ac nisi aucto
 ## Key Mechanics
 
 ### Foraging
-[![Foraging Flowchart](https://miro.com/app/board/uXjVL1zyLgs=/)  
+[!Foraging Flowchart](https://miro.com/app/board/uXjVL1zyLgs=/)  
+
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque et bibendum erat, in dictum orci. Morbi vel ante ut orci condimentum viverra vel et est.
 
 ## Clearing the Tutorial
