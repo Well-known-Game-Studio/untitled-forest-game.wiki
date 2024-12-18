@@ -30,7 +30,7 @@ Different forage material can be grown directly, or spawn semi-randomly if condi
 ### Processing Material
 Players can process one material at a time (or queue a stack of materials) by placing that item into a special inventory slot, either via a menu selection or by moving the item directly to the slot in the inventory UI. Refer to game mechanics > Processing for specifics.
 
-### Interacting with wildlife
+### Interacting with Wildlife
 One type of bug (maybe two) will be available to interact with early on upon reaching a certain amount of biomass (enough to cut off and give your first chunk away).
 
 Earthworm - improves soil quality of an area of cells, stimulating growth (fertilizer effect)
