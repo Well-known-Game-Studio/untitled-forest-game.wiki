@@ -1,0 +1,1 @@
+This page describes the various systems and their architecture that will provide the functionality for the prototype and the game as a whole.
